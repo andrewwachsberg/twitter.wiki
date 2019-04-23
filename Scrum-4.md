@@ -5,6 +5,5 @@ Hayden: Wiki and begin the google presentation
 
 Andrew: Continue to code and complete user stories
 
-## Product Backlog
-
-A problem that occurred for us is that it was 
+## Review of Day
+At this point, we have completed every user story except for two, first the addition of a female version of the site, and the 
