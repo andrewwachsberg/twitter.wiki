@@ -1,6 +1,6 @@
 Welcome to the official wiki for BANGOUT ™, the social media for fighters to search for potential matches.
 
-## User Stories:
+## Sprint Backlog:
 
 1. As a professional fighter, I want to be able to see my opponent before I accept a fight so that I can know whether I can potentially win.
 
