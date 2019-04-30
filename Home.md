@@ -16,6 +16,4 @@ Welcome to the official wiki for BANGOUT ™, the social media for fighters to s
 
 7. As a female fighter, I want the ability to choose which gender I am/want to fight so that I don't have to fight with men.
 
-8. As a Google fanboy, I want to be able to sign in using my google account so I don't have to remember another password.
-
-9. As an inexperienced fighter, I want the ability to learn how to fight so I can participate.
+8. As an inexperienced fighter, I want the ability to learn how to fight so I can participate.
