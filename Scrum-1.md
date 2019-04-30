@@ -15,7 +15,7 @@ Hayden (Scrum Master) - Begin the wiki and burndown chart.
 Andrew (Product owner) - Code CSS to improve the look of the site.
 
 ## First-day accomplishment
-We were able to complete our first user story, which was to 
+We were able to complete our first user story, which was to give users the ability to post an image. This was a great step for our team because it got the ball rolling for the sprint.
 
 ## Product Backlog
 We had an initial issue within our code where we were unable to resize and transform the text box. It has now since been fixed and we have a properly sized and positioned text box.
