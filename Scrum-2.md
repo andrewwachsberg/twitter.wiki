@@ -5,7 +5,7 @@ In the second scrum, we continued on with our work from the last class, where An
 
 ## What was accomplished
 
-Andrew completed the user stories of changing the time from epoch to a 24-hour clock, along with designing the website nicely, adding a background image and making the site red. The avatars also were rounded.
+Andrew completed the user stories of changing the time from epoch to a 24-hour clock, along with designing the website nicely and making the site red. The avatars also were rounded.
 
 ## Product Backlog
 
