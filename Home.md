@@ -8,7 +8,7 @@ Welcome to the official wiki for BANGOUT ™, the social media for fighters to s
 
 3. As a fighter, I want to have a red coloured site, so I can imagine bathing in the blood of my opponents.
 
-4. As a human being, I want a working website so I don't waste my time.
+4. As a human being, I want the time to not be shown in epoch so I don't get confused.
 
 5. As a professional, I want a site that is designed well so it can seem credible.
 
